@@ -203,10 +203,10 @@ const CLIENT_LOGOS = [
           <circle cx="5.5" cy="11" r="1.8" fill="#9B5DE5" />
         </svg>
         <div className="leading-tight">
-          <div className="font-serif text-[10.5px] font-bold text-[#1D3557] whitespace-nowrap">
+          <div className="font-serif text-[10px] sm:text-[10.5px] font-bold text-[#1D3557] sm:whitespace-nowrap">
             Kokilaben Dhirubhai Ambani
           </div>
-          <div className="font-sans text-[9px] font-semibold text-[#C82333] text-right">
+          <div className="font-sans text-[8.5px] sm:text-[9px] font-semibold text-[#C82333] text-right">
             Hospital
           </div>
         </div>
@@ -347,7 +347,7 @@ export function ClientsSection() {
                 return (
                   <div
                     key={logo.name}
-                    className={`flex h-24 items-center justify-center px-3 py-3 transition-opacity hover:opacity-85 ${
+                    className={`flex h-20 sm:h-24 items-center justify-center px-2 sm:px-3 py-2.5 transition-opacity hover:opacity-85 border-b border-sage-muted/15 lg:border-b-0 ${
                       isFirstRow ? "lg:border-b lg:border-sage-muted/20" : ""
                     } ${!isLastInRowDesktop ? "lg:border-r lg:border-sage-muted/20" : ""}`}
                   >

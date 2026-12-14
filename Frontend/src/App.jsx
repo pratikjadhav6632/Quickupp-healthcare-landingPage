@@ -90,7 +90,7 @@ export function App() {
   }
 
   return (
-    <div className="min-h-screen bg-cream text-ink font-sans">
+    <div className="min-h-screen overflow-x-hidden bg-cream text-ink font-sans">
       <Navbar onNavigateHome={handleNavigateHome} />
 
       <main>

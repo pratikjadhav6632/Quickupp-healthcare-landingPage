@@ -217,7 +217,7 @@ export function AuditFormSection() {
         {/* Split Card: Curved Image Left + Audit Form Right */}
         <div className="mt-10 flex flex-col overflow-hidden rounded-[14px] border border-sage-muted/25 bg-[#FAF9F5] shadow-sm lg:flex-row">
           {/* Left Hospital Image Panel with Smooth Curve into Form */}
-          <div className="relative min-h-[340px] lg:w-[34%] lg:shrink-0 overflow-hidden">
+          <div className="relative flex flex-col justify-end min-h-[380px] sm:min-h-[420px] lg:min-h-0 lg:w-[34%] lg:shrink-0 overflow-hidden">
             <img
               src={hospitalBuildingImg}
               alt="Modern hospital entrance"
@@ -229,7 +229,7 @@ export function AuditFormSection() {
             />
 
             {/* 3 Key Highlights */}
-            <div className="relative z-10 flex h-full flex-col justify-end p-6 sm:p-7 space-y-4">
+            <div className="relative z-10 p-6 sm:p-7 space-y-4">
               {LEFT_HIGHLIGHTS.map(({ line1, line2, Icon }) => (
                 <div key={line1} className="flex items-center gap-3.5">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[8px] bg-sage-tint text-forest">
@@ -419,7 +419,7 @@ export function AuditFormSection() {
                 {/* Submit Button */}
                 <button
                   type="submit"
-                  className="mt-7 inline-flex w-full items-center justify-center gap-2.5 rounded-[8px] bg-forest px-6 py-3.5 font-sans text-[15.5px] font-semibold text-cream shadow-xs transition-colors duration-200 hover:bg-forest-hover cursor-pointer"
+                  className="mt-7 inline-flex w-full items-center justify-center gap-2 rounded-[8px] bg-forest px-4 sm:px-6 py-3.5 font-sans text-[13.5px] sm:text-[15.5px] font-semibold whitespace-nowrap text-cream shadow-xs transition-colors duration-200 hover:bg-forest-hover cursor-pointer"
                 >
                   <span>Request My Free Growth Audit</span>
                   <ArrowRightIcon className="w-4 h-4" />

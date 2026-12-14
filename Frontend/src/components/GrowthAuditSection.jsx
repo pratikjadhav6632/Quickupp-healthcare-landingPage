@@ -131,12 +131,17 @@ export function GrowthAuditSection() {
           </div>
 
           {/* 3-Item Benefit Strip */}
-          <div className="mt-7 flex max-w-[500px] flex-wrap items-center gap-5 sm:gap-6">
+          <div className="mt-7 grid max-w-[500px] grid-cols-3 gap-3 sm:flex sm:flex-wrap sm:items-center sm:gap-6">
             {AUDIT_BENEFITS.map(({ line1, line2, Icon }, index) => (
-              <div key={line2} className="flex items-center gap-5 sm:gap-6">
-                <div className="flex items-center gap-2.5">
-                  <Icon className="h-6 w-6 shrink-0 text-forest" />
-                  <div className="font-sans text-[12.5px] font-semibold leading-[1.3] text-ink">
+              <div
+                key={line2}
+                className={`flex items-center sm:gap-6 ${
+                  index > 0 ? "border-l border-sage-muted/40 pl-3 sm:border-l-0 sm:pl-0" : ""
+                }`}
+              >
+                <div className="flex flex-col items-start gap-1.5 sm:flex-row sm:items-center sm:gap-2.5">
+                  <Icon className="h-5 w-5 sm:h-6 sm:w-6 shrink-0 text-forest" />
+                  <div className="font-sans text-[11.5px] sm:text-[12.5px] font-semibold leading-[1.3] text-ink">
                     <div>{line1}</div>
                     <div>{line2}</div>
                   </div>

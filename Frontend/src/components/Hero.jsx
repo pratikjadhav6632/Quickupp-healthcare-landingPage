@@ -29,36 +29,40 @@ function ArrowRightIcon({ className = "w-4 h-4" }) {
 
 export function Hero() {
   return (
-    <section id="home" className="bg-cream pt-8 pb-10 sm:pt-10 sm:pb-12 lg:pt-12 lg:pb-12">
+    <section id="home" className="bg-cream pt-6 pb-8 sm:pt-10 sm:pb-12 lg:pt-12 lg:pb-12">
       <Container>
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-12">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Editorial Copy, CTAs & Stats */}
           <div className="lg:col-span-6 xl:col-span-6">
             {/* Eyebrow */}
-            <div className="flex items-center gap-4">
-              <span className="font-sans text-[11.5px] font-semibold uppercase tracking-[0.2em] text-forest">
+            <div className="flex items-center gap-3 sm:gap-4">
+              <span className="font-sans text-[11px] sm:text-[11.5px] font-semibold uppercase tracking-[0.18em] sm:tracking-[0.2em] text-forest">
                 Healthcare Digital Growth Partner
               </span>
-              <span className="h-[1px] w-14 bg-sage-muted/70" aria-hidden="true" />
+              <span className="h-[1px] w-10 sm:w-14 bg-sage-muted/70 shrink-0" aria-hidden="true" />
             </div>
 
             {/* Main Display Headline */}
-            <h1 className="mt-6 font-serif text-[38px] sm:text-[48px] lg:text-[54px] font-semibold leading-[1.12] tracking-[-0.015em] text-ink">
+            <h1 className="mt-4 sm:mt-6 font-serif text-[34px] sm:text-[48px] lg:text-[54px] font-semibold leading-[1.12] tracking-[-0.015em] text-ink">
               Helping Hospitals &amp; Clinics Attract More Qualified Patient Enquiries.
             </h1>
 
             {/* Supporting Body Copy */}
-            <p className="mt-6 max-w-[490px] font-sans text-[15.5px] sm:text-[16.5px] leading-[1.65] text-ink/80">
+            <p className="mt-4 sm:mt-6 max-w-[490px] font-sans text-[15px] sm:text-[16.5px] leading-[1.65] text-ink/80">
               Strategic Google Ads, SEO and digital marketing solutions designed to help
               healthcare businesses improve online visibility, attract relevant patient
               enquiries and grow sustainably.
             </p>
 
             {/* Primary & Secondary CTAs */}
-            <div className="mt-8 flex flex-wrap items-center gap-6 sm:gap-8">
-              <Button variant="primary" href="#growth-audit">
+            <div className="mt-7 sm:mt-8 flex flex-col items-center gap-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-8">
+              <Button
+                variant="primary"
+                href="#growth-audit"
+                className="w-full sm:w-auto px-5 sm:px-6 text-[13.5px] sm:text-[14.5px]"
+              >
                 <span>Get Your Free Healthcare Growth Audit</span>
-                <ArrowRightIcon className="w-4 h-4" />
+                <ArrowRightIcon className="w-4 h-4 shrink-0" />
               </Button>
 
               <Button variant="link" href="#schedule-call">
@@ -67,21 +71,26 @@ export function Hero() {
             </div>
 
             {/* Key Metrics */}
-            <div className="mt-11 flex flex-wrap items-center gap-6 sm:gap-9">
+            <div className="mt-9 sm:mt-11 grid grid-cols-3 gap-3 sm:flex sm:flex-wrap sm:items-center sm:gap-9">
               {HERO_STATS.map((stat, index) => (
-                <div key={stat.label} className="flex items-center gap-6 sm:gap-9">
+                <div
+                  key={stat.label}
+                  className={`flex items-center sm:gap-9 ${
+                    index > 0 ? "border-l border-sage-muted/45 pl-3 sm:border-l-0 sm:pl-0" : ""
+                  }`}
+                >
                   <div>
-                    <div className="font-serif text-[28px] sm:text-[32px] font-semibold leading-none text-ink">
+                    <div className="font-serif text-[24px] sm:text-[32px] font-semibold leading-none text-ink">
                       <CountUpNumber target={stat.target} suffix={stat.suffix} />
                     </div>
-                    <div className="mt-2 font-sans text-[12.5px] text-ink/75">
+                    <div className="mt-1.5 sm:mt-2 font-sans text-[11.5px] sm:text-[12.5px] leading-snug text-ink/75">
                       {stat.label}
                     </div>
                   </div>
 
                   {index < HERO_STATS.length - 1 && (
                     <span
-                      className="h-10 w-[1px] bg-sage-muted/45"
+                      className="hidden sm:block h-10 w-[1px] bg-sage-muted/45"
                       aria-hidden="true"
                     />
                   )}

@@ -14,11 +14,11 @@ export function Button({
 
   const variants = {
     primary:
-      "bg-forest text-cream hover:bg-forest-hover rounded-[6px] px-6 py-3.5 text-[14.5px] shadow-xs",
+      "bg-forest text-cream hover:bg-forest-hover rounded-[6px] px-4 sm:px-6 py-3 sm:py-3.5 text-[12.5px] sm:text-[14.5px] whitespace-nowrap shadow-xs",
     outline:
-      "border border-sage-muted/85 bg-transparent text-ink hover:bg-forest hover:text-cream hover:border-forest rounded-[5px] px-4.5 py-2 text-[13.5px]",
+      "border border-sage-muted/85 bg-transparent text-ink hover:bg-forest hover:text-cream hover:border-forest rounded-[5px] px-4.5 py-2 text-[13.5px] whitespace-nowrap",
     link:
-      "bg-transparent text-ink hover:text-forest border-b border-forest/70 pb-1 text-[14.5px] rounded-none px-0 py-0",
+      "bg-transparent text-ink hover:text-forest border-b border-forest/70 pb-1 text-[14px] sm:text-[14.5px] rounded-none px-0 py-0 whitespace-nowrap",
   };
 
   const classes = `${baseStyles} ${variants[variant] || variants.primary} ${className}`;

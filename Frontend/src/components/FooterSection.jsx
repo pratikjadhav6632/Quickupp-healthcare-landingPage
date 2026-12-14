@@ -155,10 +155,10 @@ export function FooterSection({ onOpenLegal, onOpenCookieSettings }) {
             </p>
 
             {/* Dual CTAs */}
-            <div className="mt-7 flex flex-wrap items-center gap-4">
+            <div className="mt-7 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3.5 sm:gap-4">
               <a
                 href="#schedule-call"
-                className="inline-flex items-center justify-center gap-2.5 rounded-[7px] bg-cream px-6 py-3.5 font-sans text-[14.5px] font-semibold text-forest transition-colors hover:bg-sage-tint"
+                className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-[7px] bg-cream px-6 py-3.5 font-sans text-[14.5px] font-semibold text-forest transition-colors hover:bg-sage-tint"
               >
                 <span>Request Free Growth Audit</span>
                 <ArrowRightIcon className="h-4 w-4" />
@@ -166,7 +166,7 @@ export function FooterSection({ onOpenLegal, onOpenCookieSettings }) {
 
               <a
                 href="tel:+919975683395"
-                className="inline-flex items-center justify-center gap-2 rounded-[7px] border border-cream/45 px-5 py-3.5 font-sans text-[14.5px] font-medium text-cream transition-colors hover:bg-cream/10"
+                className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-[7px] border border-cream/45 px-5 py-3.5 font-sans text-[14.5px] font-medium text-cream transition-colors hover:bg-cream/10"
               >
                 <PhoneOutlineIcon className="h-4 w-4" />
                 <span>Talk to an Expert</span>
@@ -174,12 +174,17 @@ export function FooterSection({ onOpenLegal, onOpenCookieSettings }) {
             </div>
 
             {/* 3-Item Benefit Strip */}
-            <div className="mt-8 flex flex-wrap items-center gap-5 sm:gap-6">
+            <div className="mt-8 grid grid-cols-3 gap-3 sm:flex sm:flex-wrap sm:items-center sm:gap-6">
               {BANNER_METRICS.map(({ line1, line2, Icon }, index) => (
-                <div key={line2} className="flex items-center gap-5 sm:gap-6">
-                  <div className="flex items-center gap-2.5">
-                    <Icon className="h-5 w-5 shrink-0 text-sage-tint" />
-                    <div className="font-sans text-[12px] leading-[1.35] text-cream/90">
+                <div
+                  key={line2}
+                  className={`flex items-center sm:gap-6 ${
+                    index > 0 ? "border-l border-cream/20 pl-3 sm:border-l-0 sm:pl-0" : ""
+                  }`}
+                >
+                  <div className="flex flex-col items-start gap-1.5 sm:flex-row sm:items-center sm:gap-2.5">
+                    <Icon className="h-4 w-4 sm:h-5 sm:w-5 shrink-0 text-sage-tint" />
+                    <div className="font-sans text-[11px] sm:text-[12px] leading-[1.3] text-cream/90">
                       <div className="font-semibold">{line1}</div>
                       <div>{line2}</div>
                     </div>

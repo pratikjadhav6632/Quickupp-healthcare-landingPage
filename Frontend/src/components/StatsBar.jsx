@@ -124,11 +124,11 @@ export function StatsBar() {
       className="bg-white/50 border-y border-sage-muted/20 py-8 sm:py-10"
     >
       <Container>
-        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-0">
+        <div className="grid grid-cols-1 divide-y divide-sage-muted/20 sm:grid-cols-2 sm:divide-y-0 sm:gap-8 lg:grid-cols-4 lg:gap-0">
           {STATS.map(({ value, target, suffix, title, description, Icon }, index) => (
             <div
               key={title}
-              className={`flex items-start gap-4 ${
+              className={`flex items-start gap-4 py-5 first:pt-0 last:pb-0 sm:py-0 ${
                 index > 0 ? "lg:border-l lg:border-sage-muted/30 lg:pl-8" : ""
               } ${index < STATS.length - 1 ? "lg:pr-8" : ""}`}
             >
